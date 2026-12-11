@@ -1,0 +1,192 @@
+{
+ "s3_prefix": "20261211-llm-el-vc",
+ "proposed_name": "L11",
+ "sentences": [
+  "001",
+  "005",
+  "012",
+  "014",
+  "017",
+  "036",
+  "060",
+  "076",
+  "079",
+  "087"
+ ],
+ "speakers": [
+  "jvs003",
+  "jvs014"
+ ],
+ "text": {
+  "001": "また、東寺のように、五大明王と呼ばれる、主要な明王の中央に配されることも多い。",
+  "005": "シルバーサーファー襲撃事件までに、リチャーズは、チーム名と共に、国際的にスーパーヒーロー、および、有名人として、認知されている。",
+  "012": "構造は、鋼製の単一アーチで、橋脚は、石積みである。",
+  "014": "クィーンズアベニューアルファに所属している。",
+  "017": "ただし、ギャンブル依存症の入院治療を行っている病院は、わずかである。",
+  "036": "番組冒頭を、東京ムービー製作のアニメーションで、表現する点も、共通していた。",
+  "060": "母は、ピーターマリッツバーグの精神病院に入院しているときに、ベッシーを産む。",
+  "076": "ディオニューソスの、寵愛を受ける、オイネウス王と、妃、アルタイアーの間に、カリュドーンの王女として、生を受けた。",
+  "079": "大洋漁業オーナーの、中部謙吉の命を受けて、プロ野球球団の、大洋ホエールズに関わる。",
+  "087": "福岡ダイエーホークスではなく、長距離砲の補強を目指していた、大阪近鉄バファローズから、オファーを受けて入団。"
+ },
+ "readings": {
+  "001": {
+   "東寺": "とうじ",
+   "五大明王": "ごだいみょうおう"
+  },
+  "012": {
+   "鋼製": "こうせい",
+   "橋脚": "きょうきゃく",
+   "石積み": "いしづみ"
+  },
+  "076": {
+   "寵愛": "ちょうあい"
+  },
+  "079": {
+   "大洋漁業": "たいようぎょぎょう",
+   "中部謙吉": "なかべけんきち"
+  },
+  "087": {
+   "補強": "ほきょう"
+  }
+ },
+ "items": [
+  {
+   "role": "baseline",
+   "speaker": "jvs003",
+   "sentence": "001",
+   "file": "audio/a/jvs003_001.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs014",
+   "sentence": "005",
+   "file": "audio/a/jvs014_005.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs003",
+   "sentence": "012",
+   "file": "audio/a/jvs003_012.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs014",
+   "sentence": "014",
+   "file": "audio/a/jvs014_014.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs003",
+   "sentence": "017",
+   "file": "audio/a/jvs003_017.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs014",
+   "sentence": "036",
+   "file": "audio/a/jvs014_036.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs003",
+   "sentence": "060",
+   "file": "audio/a/jvs003_060.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs014",
+   "sentence": "076",
+   "file": "audio/a/jvs014_076.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs003",
+   "sentence": "079",
+   "file": "audio/a/jvs003_079.wav"
+  },
+  {
+   "role": "baseline",
+   "speaker": "jvs014",
+   "sentence": "087",
+   "file": "audio/a/jvs014_087.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs003",
+   "sentence": "001",
+   "file": "audio/b/jvs003_001.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs014",
+   "sentence": "005",
+   "file": "audio/b/jvs014_005.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs003",
+   "sentence": "012",
+   "file": "audio/b/jvs003_012.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs014",
+   "sentence": "014",
+   "file": "audio/b/jvs014_014.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs003",
+   "sentence": "017",
+   "file": "audio/b/jvs003_017.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs014",
+   "sentence": "036",
+   "file": "audio/b/jvs014_036.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs003",
+   "sentence": "060",
+   "file": "audio/b/jvs003_060.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs014",
+   "sentence": "076",
+   "file": "audio/b/jvs014_076.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs003",
+   "sentence": "079",
+   "file": "audio/b/jvs003_079.wav"
+  },
+  {
+   "role": "proposed",
+   "speaker": "jvs014",
+   "sentence": "087",
+   "file": "audio/b/jvs014_087.wav"
+  }
+ ],
+ "practice": {
+  "a": "audio/practice/a.wav",
+  "b": "audio/practice/b.wav",
+  "text": "フォーミュラカーは、通常、オープンホイールで、シングルシーターである。"
+ },
+ "checks": {
+  "natural": {
+   "answer": "B",
+   "a": "audio/check/natural_a.wav",
+   "b": "audio/check/natural_b.wav"
+  },
+  "intel": {
+   "answer": "A",
+   "a": "audio/check/intel_a.wav",
+   "b": "audio/check/intel_b.wav"
+  }
+ }
+}
